@@ -1,0 +1,15 @@
+# Build folders
+build/
+bin/
+out/
+
+# Executables
+*.exe
+*.out
+
+# Object files
+*.o
+*.obj
+
+# Logs
+*.log
