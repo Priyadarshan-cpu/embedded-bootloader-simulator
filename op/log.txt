@@ -1,0 +1,403 @@
+[INFO] Bootloader Started
+[INFO] Firmware Found
+[INFO] Firmware Verified
+[INFO] Jumping To Firmware
+[INFO] Firmware Started
+[INFO] System Init
+[INFO] Memory Init
+[INFO] Scheduler Init
+[INFO] Firmware Running
+[INFO] Bootloader Started
+[INFO] Firmware Found
+[INFO] Firmware Verified
+[INFO] Jumping To Firmware
+[INFO] Firmware Started
+[INFO] System Init
+[INFO] Memory Init
+[INFO] Scheduler Init
+[INFO] Firmware Running
+[INFO] Bootloader Started
+[INFO] Firmware Found
+[INFO] Firmware Verified
+[INFO] Jumping To Firmware
+[INFO] Firmware Started
+[INFO] System Init
+[INFO] Memory Init
+[INFO] Scheduler Init
+[INFO] Firmware Running
+[INFO] Bootloader Started
+[INFO] Firmware Found
+[INFO] Firmware Verified
+[INFO] Jumping To Firmware
+[INFO] Firmware Started
+[INFO] System Init
+[WARN] Memory Usage Above 70%
+[INFO] Scheduler Init
+[ERROR] Sensor Calibration Failed
+[INFO] Firmware Running
+[INFO] Bootloader Started
+[INFO] Firmware Found
+[INFO] Firmware Verified
+[INFO] Jumping To Firmware
+[INFO] Firmware Started
+[INFO] System Init
+[WARN] Memory Usage Above 70%
+[INFO] Scheduler Init
+[ERROR] Sensor Calibration Failed
+[INFO] Firmware Running
+[INFO] Bootloader Started
+[INFO] Firmware Found
+[INFO] Firmware Verified
+[INFO] Jumping To Firmware
+[INFO] State = BOOT
+[INFO] State = INIT
+[WARN] Memory Usage Above 70%
+[INFO] State = RUNNING
+[ERROR] Sensor Calibration Failed
+[INFO] State = ERROR
+[INFO] State = RECOVERY
+[INFO] State = RUNNING
+[INFO] Bootloader Started
+[INFO] Firmware Found
+[INFO] Firmware Verified
+[INFO] Jumping To Firmware
+[INFO] State = BOOT
+[INFO] State = INIT
+[WARN] Memory Usage Above 70%
+[INFO] State = RUNNING
+[ERROR] Sensor Calibration Failed
+[INFO] State = ERROR
+[INFO] State = RECOVERY
+[INFO] State = RUNNING
+[INFO] Bootloader Started
+[INFO] Firmware Found
+[INFO] Firmware Verified
+[INFO] Jumping To Firmware
+[INFO] State = BOOT
+[INFO] State = INIT
+[WARN] Memory Usage Above 70%
+[INFO] State = RUNNING
+[ERROR] Sensor Calibration Failed
+[INFO] State = ERROR
+[INFO] State = RECOVERY
+[INFO] State = RUNNING
+[INFO] State = RUNNING
+[ERROR] Fault Detected
+[INFO] State = ERROR
+[INFO] State = RECOVERY
+[INFO] State = RUNNING
+[INFO] Bootloader Started
+[INFO] Firmware Found
+[INFO] Firmware Verified
+[INFO] Jumping To Firmware
+[INFO] State = BOOT
+[INFO] State = INIT
+[WARN] Memory Usage Above 70%
+[INFO] State = RUNNING
+[INFO] Watchdog Kicked
+[ERROR] Fault Detected
+[ERROR] Watchdog Timeout
+[INFO] State = ERROR
+[INFO] State = RECOVERY
+[INFO] State = RUNNING
+[INFO] Bootloader Started
+[INFO] Firmware Found
+[INFO] Firmware Verified
+[INFO] Jumping To Firmware
+[INFO] State = BOOT
+[INFO] State = INIT
+[WARN] Memory Usage Above 70%
+[INFO] State = RUNNING
+[INFO] Watchdog Kicked
+[ERROR] Fault Detected
+[ERROR] Watchdog Timeout
+[INFO] State = ERROR
+[INFO] State = RECOVERY
+[INFO] State = RUNNING
+[INFO] Bootloader Started
+[INFO] Firmware Found
+[INFO] Firmware Verified
+[INFO] Jumping To Firmware
+[INFO] State = BOOT
+[INFO] State = INIT
+[WARN] Memory Usage Above 70%
+[INFO] State = RUNNING
+[INFO] Watchdog Kicked
+[INFO] State = ERROR
+[ERROR] MEMORY_FAULT
+[INFO] Clearing Memory Buffers
+[INFO] State = RECOVERY
+[INFO] State = RUNNING
+[INFO] Bootloader Started
+[INFO] Firmware Found
+[INFO] Firmware Verified
+[INFO] Jumping To Firmware
+[INFO] State = BOOT
+[INFO] State = INIT
+[INFO] Watchdog Initialized
+[WARN] Memory Usage Above 70%
+[INFO] State = RUNNING
+[INFO] Watchdog Kicked
+[ERROR] Watchdog Timeout
+[INFO] State = ERROR
+[ERROR] WATCHDOG_FAULT
+[INFO] Performing System Reset
+[INFO] State = RECOVERY
+[INFO] State = RUNNING
+[INFO] Bootloader Started
+[INFO] Firmware Found
+[INFO] Firmware Verified
+[INFO] Jumping To Firmware
+[INFO] State = BOOT
+[INFO] State = INIT
+[INFO] Watchdog Initialized
+[WARN] Memory Usage Above 70%
+[INFO] State = RUNNING
+[INFO] Watchdog Kicked
+[ERROR] Watchdog Timeout
+[INFO] State = ERROR
+[ERROR] WATCHDOG_FAULT
+[INFO] Performing System Reset
+[INFO] State = RECOVERY
+[INFO] State = RUNNING
+[2026-06-10 13:09:55] [INFO] Bootloader Started
+[2026-06-10 13:09:55] [INFO] Firmware Found
+[2026-06-10 13:09:55] [INFO] Firmware Verified
+[2026-06-10 13:09:55] [INFO] Jumping To Firmware
+[2026-06-10 13:09:55] [INFO] State = BOOT
+[2026-06-10 13:09:55] [INFO] State = INIT
+[2026-06-10 13:09:55] [INFO] Watchdog Initialized
+[2026-06-10 13:09:55] [WARN] Memory Usage Above 70%
+[2026-06-10 13:09:55] [INFO] State = RUNNING
+[2026-06-10 13:09:55] [INFO] Watchdog Kicked
+[2026-06-10 13:09:55] [ERROR] Watchdog Timeout
+[2026-06-10 13:09:55] [INFO] State = ERROR
+[2026-06-10 13:09:55] [ERROR] WATCHDOG_FAULT
+[2026-06-10 13:09:55] [INFO] Performing System Reset
+[2026-06-10 13:09:55] [INFO] State = RECOVERY
+[2026-06-10 13:09:55] [INFO] State = RUNNING
+[2026-06-10 13:17:19] [INFO] Bootloader Started
+[2026-06-10 13:17:19] [INFO] Firmware Found
+[2026-06-10 13:17:19] [INFO] Firmware Verified
+[2026-06-10 13:17:19] [INFO] Jumping To Firmware
+[2026-06-10 13:17:19] [INFO] State = BOOT
+[2026-06-10 13:17:19] [INFO] State = INIT
+[2026-06-10 13:17:19] [INFO] Watchdog Initialized
+[2026-06-10 13:17:19] [WARN] Memory Usage Above 70%
+[2026-06-10 13:17:19] [INFO] State = RUNNING
+[2026-06-10 13:17:19] [INFO] Watchdog Kicked
+[2026-06-10 13:17:19] [ERROR] Watchdog Timeout
+[2026-06-10 13:17:19] [INFO] State = ERROR
+[2026-06-10 13:17:19] [ERROR] WATCHDOG_FAULT
+[2026-06-10 13:17:19] [INFO] Performing System Reset
+[2026-06-10 13:17:19] [INFO] State = RECOVERY
+[2026-06-10 13:17:19] [INFO] State = RUNNING
+[2026-06-10 13:31:20] [INFO] Bootloader Started
+[2026-06-10 13:31:20] [INFO] Firmware Found
+[2026-06-10 13:31:20] [INFO] Firmware Verified
+[2026-06-10 13:31:20] [INFO] Jumping To Firmware
+[2026-06-10 13:31:20] [INFO] State = BOOT
+[2026-06-10 13:31:20] [INFO] State = INIT
+[2026-06-10 13:31:20] [INFO] Watchdog Initialized
+[2026-06-10 13:31:20] [WARN] Memory Usage Above 70%
+[2026-06-10 13:31:20] [INFO] State = RUNNING
+[2026-06-10 13:31:20] [INFO] Watchdog Kicked
+[2026-06-10 13:31:20] [ERROR] Watchdog Timeout
+[2026-06-10 13:31:20] [INFO] State = ERROR
+[2026-06-10 13:31:20] [ERROR] WATCHDOG_FAULT
+[2026-06-10 13:31:20] [INFO] Performing System Reset
+[2026-06-10 13:31:20] [INFO] State = RECOVERY
+[2026-06-10 13:31:20] [INFO] State = RUNNING
+[2026-06-10 13:31:28] [INFO] Bootloader Started
+[2026-06-10 13:31:28] [INFO] Firmware Found
+[2026-06-10 13:31:28] [INFO] Firmware Verified
+[2026-06-10 13:31:28] [INFO] Jumping To Firmware
+[2026-06-10 13:31:28] [INFO] State = BOOT
+[2026-06-10 13:31:28] [INFO] State = INIT
+[2026-06-10 13:31:28] [INFO] Watchdog Initialized
+[2026-06-10 13:31:28] [WARN] Memory Usage Above 70%
+[2026-06-10 13:31:28] [INFO] State = RUNNING
+[2026-06-10 13:31:28] [INFO] Watchdog Kicked
+[2026-06-10 13:31:28] [ERROR] Watchdog Timeout
+[2026-06-10 13:31:28] [INFO] State = ERROR
+[2026-06-10 13:31:28] [ERROR] WATCHDOG_FAULT
+[2026-06-10 13:31:28] [INFO] Performing System Reset
+[2026-06-10 13:31:28] [INFO] State = RECOVERY
+[2026-06-10 13:31:28] [INFO] State = RUNNING
+[2026-06-10 13:31:30] [INFO] Bootloader Started
+[2026-06-10 13:31:30] [INFO] Firmware Found
+[2026-06-10 13:31:30] [INFO] Firmware Verified
+[2026-06-10 13:31:30] [INFO] Jumping To Firmware
+[2026-06-10 13:31:30] [INFO] State = BOOT
+[2026-06-10 13:31:30] [INFO] State = INIT
+[2026-06-10 13:31:30] [INFO] Watchdog Initialized
+[2026-06-10 13:31:30] [WARN] Memory Usage Above 70%
+[2026-06-10 13:31:30] [INFO] State = RUNNING
+[2026-06-10 13:31:30] [INFO] Watchdog Kicked
+[2026-06-10 13:31:30] [ERROR] Watchdog Timeout
+[2026-06-10 13:31:30] [INFO] State = ERROR
+[2026-06-10 13:31:30] [ERROR] WATCHDOG_FAULT
+[2026-06-10 13:31:30] [INFO] Performing System Reset
+[2026-06-10 13:31:30] [INFO] State = RECOVERY
+[2026-06-10 13:31:30] [INFO] State = RUNNING
+[2026-06-10 13:35:00] [INFO] Bootloader Started
+[2026-06-10 13:35:00] [INFO] Firmware Found
+[2026-06-10 13:35:00] [INFO] Firmware Verified
+[2026-06-10 13:35:00] [INFO] Jumping To Firmware
+[2026-06-10 13:35:00] [INFO] State = BOOT
+[2026-06-10 13:35:00] [INFO] State = INIT
+[2026-06-10 13:35:00] [INFO] Watchdog Initialized
+[2026-06-10 13:35:00] [WARN] Memory Usage Above 70%
+[2026-06-10 13:35:00] [INFO] State = RUNNING
+[2026-06-10 13:35:00] [INFO] Watchdog Kicked
+[2026-06-10 13:35:00] [INFO] State = ERROR
+[2026-06-10 13:35:00] [ERROR] MEMORY_FAULT
+[2026-06-10 13:35:00] [INFO] Clearing Memory Buffers
+[2026-06-10 13:35:00] [INFO] State = RECOVERY
+[2026-06-10 13:35:00] [INFO] State = RUNNING
+[2026-06-10 13:35:12] [INFO] Bootloader Started
+[2026-06-10 13:35:12] [INFO] Firmware Found
+[2026-06-10 13:35:12] [INFO] Firmware Verified
+[2026-06-10 13:35:12] [INFO] Jumping To Firmware
+[2026-06-10 13:35:12] [INFO] State = BOOT
+[2026-06-10 13:35:12] [INFO] State = INIT
+[2026-06-10 13:35:12] [INFO] Watchdog Initialized
+[2026-06-10 13:35:12] [WARN] Memory Usage Above 70%
+[2026-06-10 13:35:12] [INFO] State = RUNNING
+[2026-06-10 13:35:12] [INFO] Watchdog Kicked
+[2026-06-10 13:35:46] [INFO] Bootloader Started
+[2026-06-10 13:35:46] [INFO] Firmware Found
+[2026-06-10 13:35:46] [INFO] Firmware Verified
+[2026-06-10 13:35:46] [INFO] Jumping To Firmware
+[2026-06-10 13:35:46] [INFO] State = BOOT
+[2026-06-10 13:35:46] [INFO] State = INIT
+[2026-06-10 13:35:46] [INFO] Watchdog Initialized
+[2026-06-10 13:35:46] [WARN] Memory Usage Above 70%
+[2026-06-10 13:35:46] [INFO] State = RUNNING
+[2026-06-10 13:35:46] [INFO] Watchdog Kicked
+[2026-06-10 13:35:49] [INFO] Bootloader Started
+[2026-06-10 13:35:49] [INFO] Firmware Found
+[2026-06-10 13:35:49] [INFO] Firmware Verified
+[2026-06-10 13:35:49] [INFO] Jumping To Firmware
+[2026-06-10 13:35:49] [INFO] State = BOOT
+[2026-06-10 13:35:49] [INFO] State = INIT
+[2026-06-10 13:35:49] [INFO] Watchdog Initialized
+[2026-06-10 13:35:49] [WARN] Memory Usage Above 70%
+[2026-06-10 13:35:49] [INFO] State = RUNNING
+[2026-06-10 13:35:49] [INFO] Watchdog Kicked
+[2026-06-10 13:35:49] [INFO] State = ERROR
+[2026-06-10 13:35:49] [ERROR] SENSOR_FAULT
+[2026-06-10 13:35:49] [INFO] Reinitializing Sensor
+[2026-06-10 13:35:49] [INFO] State = RECOVERY
+[2026-06-10 13:35:49] [INFO] State = RUNNING
+[2026-06-10 13:36:02] [INFO] Bootloader Started
+[2026-06-10 13:36:02] [INFO] Firmware Found
+[2026-06-10 13:36:02] [INFO] Firmware Verified
+[2026-06-10 13:36:02] [INFO] Jumping To Firmware
+[2026-06-10 13:36:02] [INFO] State = BOOT
+[2026-06-10 13:36:02] [INFO] State = INIT
+[2026-06-10 13:36:02] [INFO] Watchdog Initialized
+[2026-06-10 13:36:02] [WARN] Memory Usage Above 70%
+[2026-06-10 13:36:02] [INFO] State = RUNNING
+[2026-06-10 13:36:02] [INFO] Watchdog Kicked
+[2026-06-10 13:36:02] [INFO] State = ERROR
+[2026-06-10 13:36:02] [ERROR] SENSOR_FAULT
+[2026-06-10 13:36:02] [INFO] Reinitializing Sensor
+[2026-06-10 13:36:02] [INFO] State = RECOVERY
+[2026-06-10 13:36:02] [INFO] State = RUNNING
+[2026-06-10 13:36:04] [INFO] Bootloader Started
+[2026-06-10 13:36:04] [INFO] Firmware Found
+[2026-06-10 13:36:04] [INFO] Firmware Verified
+[2026-06-10 13:36:04] [INFO] Jumping To Firmware
+[2026-06-10 13:36:04] [INFO] State = BOOT
+[2026-06-10 13:36:04] [INFO] State = INIT
+[2026-06-10 13:36:04] [INFO] Watchdog Initialized
+[2026-06-10 13:36:04] [WARN] Memory Usage Above 70%
+[2026-06-10 13:36:04] [INFO] State = RUNNING
+[2026-06-10 13:36:04] [INFO] Watchdog Kicked
+[2026-06-10 13:36:04] [INFO] State = ERROR
+[2026-06-10 13:36:04] [ERROR] SENSOR_FAULT
+[2026-06-10 13:36:04] [INFO] Reinitializing Sensor
+[2026-06-10 13:36:04] [INFO] State = RECOVERY
+[2026-06-10 13:36:04] [INFO] State = RUNNING
+[2026-06-10 13:36:05] [INFO] Bootloader Started
+[2026-06-10 13:36:05] [INFO] Firmware Found
+[2026-06-10 13:36:05] [INFO] Firmware Verified
+[2026-06-10 13:36:05] [INFO] Jumping To Firmware
+[2026-06-10 13:36:05] [INFO] State = BOOT
+[2026-06-10 13:36:05] [INFO] State = INIT
+[2026-06-10 13:36:05] [INFO] Watchdog Initialized
+[2026-06-10 13:36:05] [WARN] Memory Usage Above 70%
+[2026-06-10 13:36:05] [INFO] State = RUNNING
+[2026-06-10 13:36:05] [INFO] Watchdog Kicked
+[2026-06-10 13:36:05] [INFO] State = ERROR
+[2026-06-10 13:36:05] [ERROR] MEMORY_FAULT
+[2026-06-10 13:36:05] [INFO] Clearing Memory Buffers
+[2026-06-10 13:36:05] [INFO] State = RECOVERY
+[2026-06-10 13:36:05] [INFO] State = RUNNING
+[2026-06-10 13:36:05] [INFO] Bootloader Started
+[2026-06-10 13:36:05] [INFO] Firmware Found
+[2026-06-10 13:36:05] [INFO] Firmware Verified
+[2026-06-10 13:36:05] [INFO] Jumping To Firmware
+[2026-06-10 13:36:05] [INFO] State = BOOT
+[2026-06-10 13:36:05] [INFO] State = INIT
+[2026-06-10 13:36:05] [INFO] Watchdog Initialized
+[2026-06-10 13:36:05] [WARN] Memory Usage Above 70%
+[2026-06-10 13:36:05] [INFO] State = RUNNING
+[2026-06-10 13:36:05] [INFO] Watchdog Kicked
+[2026-06-10 13:36:05] [INFO] State = ERROR
+[2026-06-10 13:36:05] [ERROR] MEMORY_FAULT
+[2026-06-10 13:36:05] [INFO] Clearing Memory Buffers
+[2026-06-10 13:36:05] [INFO] State = RECOVERY
+[2026-06-10 13:36:05] [INFO] State = RUNNING
+[2026-06-10 13:36:06] [INFO] Bootloader Started
+[2026-06-10 13:36:06] [INFO] Firmware Found
+[2026-06-10 13:36:06] [INFO] Firmware Verified
+[2026-06-10 13:36:06] [INFO] Jumping To Firmware
+[2026-06-10 13:36:06] [INFO] State = BOOT
+[2026-06-10 13:36:06] [INFO] State = INIT
+[2026-06-10 13:36:06] [INFO] Watchdog Initialized
+[2026-06-10 13:36:06] [WARN] Memory Usage Above 70%
+[2026-06-10 13:36:06] [INFO] State = RUNNING
+[2026-06-10 13:36:06] [INFO] Watchdog Kicked
+[2026-06-10 13:36:06] [INFO] State = ERROR
+[2026-06-10 13:36:06] [ERROR] MEMORY_FAULT
+[2026-06-10 13:36:06] [INFO] Clearing Memory Buffers
+[2026-06-10 13:36:06] [INFO] State = RECOVERY
+[2026-06-10 13:36:06] [INFO] State = RUNNING
+[2026-06-10 13:36:17] [INFO] Bootloader Started
+[2026-06-10 13:36:17] [INFO] Firmware Found
+[2026-06-10 13:36:17] [INFO] Firmware Verified
+[2026-06-10 13:36:17] [INFO] Jumping To Firmware
+[2026-06-10 13:36:17] [INFO] State = BOOT
+[2026-06-10 13:36:17] [INFO] State = INIT
+[2026-06-10 13:36:17] [INFO] Watchdog Initialized
+[2026-06-10 13:36:17] [WARN] Memory Usage Above 70%
+[2026-06-10 13:36:17] [INFO] State = RUNNING
+[2026-06-10 13:36:17] [INFO] Watchdog Kicked
+[2026-06-10 13:36:17] [INFO] State = ERROR
+[2026-06-10 13:36:17] [ERROR] MEMORY_FAULT
+[2026-06-10 13:36:17] [INFO] Clearing Memory Buffers
+[2026-06-10 13:36:17] [INFO] State = RECOVERY
+[2026-06-10 13:36:17] [INFO] State = RUNNING
+[2026-06-10 13:51:57] [INFO] Bootloader Started
+[2026-06-10 13:51:57] [INFO] Firmware Found
+[2026-06-10 13:51:57] [ERROR] Firmware CRC Verification Failed
+[2026-06-10 13:53:35] [INFO] Bootloader Started
+[2026-06-10 13:53:35] [INFO] Firmware Found
+[2026-06-10 13:53:35] [ERROR] Firmware CRC Verification Failed
+[2026-06-10 13:54:31] [INFO] Bootloader Started
+[2026-06-10 13:54:31] [INFO] Firmware Found
+[2026-06-10 13:54:31] [INFO] Firmware Verified
+[2026-06-10 13:54:31] [INFO] Jumping To Firmware
+[2026-06-10 13:54:31] [INFO] State = BOOT
+[2026-06-10 13:54:31] [INFO] State = INIT
+[2026-06-10 13:54:31] [INFO] Watchdog Initialized
+[2026-06-10 13:54:31] [WARN] Memory Usage Above 70%
+[2026-06-10 13:54:31] [INFO] State = RUNNING
+[2026-06-10 13:54:31] [INFO] Watchdog Kicked
+[2026-06-10 13:54:31] [INFO] State = ERROR
+[2026-06-10 13:54:31] [ERROR] MEMORY_FAULT
+[2026-06-10 13:54:31] [INFO] Clearing Memory Buffers
+[2026-06-10 13:54:31] [INFO] State = RECOVERY
+[2026-06-10 13:54:31] [INFO] State = RUNNING
